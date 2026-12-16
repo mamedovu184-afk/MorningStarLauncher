@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "server": {
+    "host": "morningstar.mc-join.me",
+    "port": 25565
+  },
+  "news": [],
+  "builds": [
+    {
+      "id": "ms-medieval",
+      "name": "Morning Star Medieval",
+      "tier": "medium",
+      "seasonal": false,
+      "version": "1.0.0",
+      "minecraft": "1.21.1",
+      "neoforge": "21.1.268",
+      "versionId": "neoforge-21.1.268",
+      "javaMajor": 21,
+      "requirements": {
+        "minRamGb": 8,
+        "recommendedRamMb": 4096
+      },
+      "packUrls": [
+        "https://github.com/mamedovu184-afk/MorningStarLauncher/releases/download/v1.0.0/ms-medieval-1.0.0-pack.zip"
+      ],
+      "packSha256": "08e5e752e3737eecfbd3b1613f564e5a0995dc669c143f47b635210e7f408a94",
+      "indexUrls": [
+        "https://github.com/mamedovu184-afk/MorningStarLauncher/releases/download/v1.0.0/ms-medieval-1.0.0-index.json"
+      ],
+      "externalFiles": [
+        {
+          "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+          "sha256": "A56939AC00F863E561C6E366561CCAB75C30456EC35D15ECF754E5A6FA9571C4",
+          "size": 1526850
+        },
+        {
+          "path": "mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
+          "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/18SR4EJw/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
+          "sha256": "42F582333FFE61366E68A9320D3C205153F2FDC5B53AD715B01543F85828E6B0",
+          "size": 3481341
+        }
+      ]
+    }
+  ]
+}
